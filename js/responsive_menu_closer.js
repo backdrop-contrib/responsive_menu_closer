@@ -3,9 +3,9 @@
 Backdrop.behaviors.responsive_menu_closerStartup = {
   attach: function (context) {
 
-    // If we have explanded the mobile menu, we want to close it if we
+    // If we have expanded the mobile menu, we want to close it if we
     // click OUTSIDE of the menu block
-    jQuery(document).click(function(event) {
+    jQuery(document).on('click', function(event) {
       var clickover = jQuery(event.target);
           
       // Is our mobile menu showing?    
